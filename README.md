@@ -1,5 +1,14 @@
 # CSE Study247 AI Voice Agent (Powered by Pipecat & Google Gemini Live)
 
+## 🎥 Project Demonstration
+
+[![Watch Project Demo](https://img.youtube.com/vi/FOD02SDguEQ/0.jpg)](https://www.youtube.com/watch?v=FOD02SDguEQ)
+
+**Click the thumbnail above to watch the complete project demonstration on YouTube.**
+
+
+
+
 A real-time, bidirectional conversational AI voice agent built with [Pipecat](https://docs.pipecat.ai/) and Google's **Gemini Live API** (native speech-to-speech audio streaming). 
 
 This voice assistant is designed for **[CSE Study247](https://csestudy247.com/)**, helping students, job seekers, and engineering aspirants explore computer science study materials, semester notes, competitive exam guides (GATE, ISRO, SBTE Bihar), modern AI/coding roadmaps, and schedule 1-on-1 guidance sessions.
